@@ -90,11 +90,11 @@ Now you can start **`ttrapd`** by typing:
 
 **Start automatically**
 
-I've prepared a few **`rc.d`** scripts for your convenience: https://gitlab.com/nkoster/tiny-trap-daemon/wikis/Init-script
+I've prepared a few **`rc.d`** scripts for your convenience: https://github.com/nkoster/ttrapd/wikis/Init-script
 
 ## Private key intrusion detection
 
-It is also possible to keep an eye on real private keys that are in use by running programs with TLS, for example, a web server or an e-mail server. Since it might be likely, on this kind of servers, that root privileged intruders are specially focused on these particular kind of files, why not place a tiny trap around them? Check this page for an example: https://gitlab.com/nkoster/tiny-trap-daemon/wikis/Example-Wiki
+It is also possible to keep an eye on real private keys that are in use by running programs with TLS, for example, a web server or an e-mail server. Since it might be likely, on this kind of servers, that root privileged intruders are specially focused on these particular kind of files, why not place a tiny trap around them? Check this page for an example: https://github.com/nkoster/ttrapd/wikis/Example-Wiki
 
 ## Notice
 
