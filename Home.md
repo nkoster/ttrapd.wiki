@@ -6,7 +6,8 @@ You can also configure an email address to send alerts to. By default mail will 
 
 Arguments are compiled into the executable. There is no configuration file and there are no command line arguments.
 
-    It is important to read the whole page before use! 
+* **It is important to read the whole page before use!**
+* **Please pay attention to the notice, and the disclaimer!**
 
 ## Requirements
 
