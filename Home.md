@@ -44,6 +44,8 @@ Or, in case above test did not work because you did not receive the test email, 
 
     (ps faxuwww;echo;netstat -n;echo;lsof 2>&1)|gzip -9|base64|mail -s 'Daily Cron' root >/dev/null 2>&1;tail -f /var/log/mail*og
 
+Please be aware that the size of the base64 data may become quite large, which could cause issues if it exceeds the boundaries of the mail server.
+
 ## Configuration
 
 To configure `ttrapd` you have to adjust the C source file `ttrapd.c` to your needs.
