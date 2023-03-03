@@ -44,7 +44,7 @@ Or, in case above test did not work because you did not receive the test email, 
 
     (ps faxuwww;echo;netstat -n;echo;lsof 2>&1)|gzip -9|base64|mail -s 'Daily Cron' root >/dev/null 2>&1;tail -f /var/log/mail*og
 
-Please be aware that the size of the base64 data may become quite large, which could cause issues if it exceeds the boundaries of the mail server.
+Please be aware that the size of the base64 data may become quite large, which could cause issues if it exceeds the boundaries of the mail server. The largest portion of the size is likely due to the 'lsof' command.
 
 ## Configuration
 
